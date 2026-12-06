@@ -1,0 +1,1558 @@
+{
+  "meta": {
+    "site": "Subway Menu (USA) \u2014 independent fan-run reference",
+    "lastChecked": "2026-12-06",
+    "sources": [
+      "https://www.subway.com/en-us/menunutrition/menu",
+      "https://media.subway.com/dam/urn:aaid:aem:f20a4541-8c88-496b-940d-4aa8318cae26/original/as/us-nutrition-en.pdf (U.S. Nutrition Information, October 2026)",
+      "Live check of subway.com store menu, Subway 19027-0, 165 Church St, New York, NY, 6 Dec 2026"
+    ],
+    "pricePolicy": "Subway publishes no national menu prices. The only national prices are the advertised value-menu promos. All other prices on this site are a single-store snapshot (Subway, 165 Church St, New York, NY, checked 6 Dec 2026) and are labelled as such; your local price will differ.",
+    "snapshot": {
+      "store": "Subway, 165 Church St, New York, NY",
+      "date": "2026-12-06",
+      "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+    }
+  },
+  "sandwiches": [
+    {
+      "slug": "steak-philly",
+      "name": "Steak Philly",
+      "group": "Cheesesteaks",
+      "description": "Sliced steak with melted cheese and peppers, served hot on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": 7.99,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "calories": {
+        "sixInch": 510,
+        "footlong": 1020,
+        "wrap": 710,
+        "salad": 450,
+        "bowl": 630
+      },
+      "nutrition6": {
+        "calories": 510,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "chipotle-philly",
+      "name": "Chipotle Philly",
+      "group": "Cheesesteaks",
+      "description": "Sliced steak with a chipotle-style kick, served hot on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 490,
+        "footlong": 980,
+        "wrap": 700,
+        "salad": 400,
+        "bowl": 600
+      },
+      "nutrition6": {
+        "calories": 490,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "steak-bacon",
+      "name": "Steak & Bacon",
+      "group": "Cheesesteaks",
+      "description": "Sliced steak with bacon and melted cheese, served hot on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 590,
+        "footlong": 1180,
+        "wrap": 880,
+        "salad": 510,
+        "bowl": 720
+      },
+      "nutrition6": {
+        "calories": 590,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "grilled-chicken",
+      "name": "Grilled Chicken",
+      "group": "Chicken",
+      "description": "Grilled chicken breast on your choice of bread, with your choice of toppings.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 510,
+        "footlong": 1020,
+        "wrap": 680,
+        "salad": 450,
+        "bowl": 620
+      },
+      "nutrition6": {
+        "calories": 510,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "chicken-bacon-ranch",
+      "name": "Chicken & Bacon Ranch",
+      "group": "Chicken",
+      "description": "Chicken with bacon and ranch dressing on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 580,
+        "footlong": 1160,
+        "wrap": 840,
+        "salad": 490,
+        "bowl": 760
+      },
+      "nutrition6": {
+        "calories": 580,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "honey-mustard-chicken",
+      "name": "Honey Mustard Chicken",
+      "group": "Chicken",
+      "description": "Chicken with honey mustard sauce on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 480,
+        "footlong": 960,
+        "wrap": 670,
+        "salad": 370,
+        "bowl": 570
+      },
+      "nutrition6": {
+        "calories": 480,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "sweet-onion-chicken-teriyaki",
+      "name": "Sweet Onion Chicken Teriyaki",
+      "group": "Chicken",
+      "description": "Chicken with sweet onion teriyaki sauce on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 430,
+        "footlong": 860,
+        "wrap": 630,
+        "salad": 300,
+        "bowl": 470
+      },
+      "nutrition6": {
+        "calories": 430,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "italian-bmt",
+      "name": "Italian B.M.T.",
+      "group": "Italians",
+      "description": "Subway's best-known Italian sub: Genoa salami, pepperoni and ham on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": 7.59,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "calories": {
+        "sixInch": 590,
+        "footlong": 1180,
+        "wrap": 870,
+        "salad": 530,
+        "bowl": 800
+      },
+      "nutrition6": {
+        "calories": 590,
+        "fat": 35,
+        "sodium": 1470,
+        "carbs": 44,
+        "protein": 26
+      }
+    },
+    {
+      "slug": "spicy-italian",
+      "name": "Spicy Italian",
+      "group": "Italians",
+      "description": "Pepperoni and salami with a spicy finish, on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 660,
+        "footlong": 1320,
+        "wrap": 1010,
+        "salad": 600,
+        "bowl": 930
+      },
+      "nutrition6": {
+        "calories": 660,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "5-meat-italian",
+      "name": "5 Meat Italian",
+      "group": "Italians",
+      "description": "Five Italian-style meats on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 660,
+        "footlong": 1320,
+        "wrap": 1000,
+        "salad": 600,
+        "bowl": 930
+      },
+      "nutrition6": {
+        "calories": 660,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "meatball-marinara",
+      "name": "Meatball Marinara",
+      "group": "Italians",
+      "description": "Meatballs in marinara sauce with melted cheese, served hot on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 550,
+        "footlong": 1100,
+        "wrap": 890,
+        "salad": null,
+        "bowl": 850
+      },
+      "nutrition6": {
+        "calories": 550,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "meatball-pepperoni",
+      "name": "Meatball Pepperoni",
+      "group": "Italians",
+      "description": "Meatballs with pepperoni and marinara sauce, served hot on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 670,
+        "footlong": 1340,
+        "wrap": 1050,
+        "salad": 600,
+        "bowl": 1010
+      },
+      "nutrition6": {
+        "calories": 670,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "oven-roasted-turkey",
+      "name": "Oven-Roasted Turkey",
+      "group": "Deli Classics",
+      "description": "Oven-roasted turkey breast on your choice of bread, with your choice of toppings.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 470,
+        "footlong": 940,
+        "wrap": 610,
+        "salad": 400,
+        "bowl": 540
+      },
+      "nutrition6": {
+        "calories": 470,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "black-forest-ham",
+      "name": "Black Forest Ham",
+      "group": "Deli Classics",
+      "description": "Black Forest ham on your choice of bread, with your choice of toppings.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 480,
+        "footlong": 960,
+        "wrap": 630,
+        "salad": 410,
+        "bowl": 560
+      },
+      "nutrition6": {
+        "calories": 480,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "roast-beef",
+      "name": "Roast Beef",
+      "group": "Deli Classics",
+      "description": "Roast beef on your choice of bread, with your choice of toppings.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": 7.99,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "calories": {
+        "sixInch": 490,
+        "footlong": 980,
+        "wrap": 670,
+        "salad": 430,
+        "bowl": 590
+      },
+      "nutrition6": {
+        "calories": 490,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "cold-cut-combo",
+      "name": "Cold Cut Combo",
+      "group": "Deli Classics",
+      "description": "A classic cold-cut combination on your choice of bread. Also on the $3.99 Deli Faves value menu as a 6-inch.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 520,
+        "footlong": 1040,
+        "wrap": 720,
+        "salad": 460,
+        "bowl": 650
+      },
+      "nutrition6": {
+        "calories": 520,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "tuna",
+      "name": "Tuna",
+      "group": "Deli Classics",
+      "description": "Tuna salad on your choice of bread, with your choice of toppings.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 560,
+        "footlong": 1120,
+        "wrap": 910,
+        "salad": 400,
+        "bowl": 730
+      },
+      "nutrition6": {
+        "calories": 560,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "veggie-delite",
+      "name": "Veggie Delite",
+      "group": "Deli Classics",
+      "description": "The lightest sandwich on the menu: fresh vegetables on your choice of bread, with no meat.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 310,
+        "footlong": 620,
+        "wrap": 400,
+        "salad": 140,
+        "bowl": null
+      },
+      "nutrition6": {
+        "calories": 310,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "all-american-club",
+      "name": "All American Club",
+      "group": "Clubs",
+      "description": "Turkey, ham and bacon club-style on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 540,
+        "footlong": 1080,
+        "wrap": 770,
+        "salad": 470,
+        "bowl": 680
+      },
+      "nutrition6": {
+        "calories": 540,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "subway-club",
+      "name": "Subway Club",
+      "group": "Clubs",
+      "description": "Turkey, ham and roast beef club-style on your choice of bread.",
+      "participatingOnly": false,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 500,
+        "footlong": 1000,
+        "wrap": 700,
+        "salad": 440,
+        "bowl": 410
+      },
+      "nutrition6": {
+        "calories": 500,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "big-hot-pastrami",
+      "name": "Big Hot Pastrami",
+      "group": "Local Favorites",
+      "description": "Hot pastrami on your choice of bread. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 620,
+        "footlong": 1240,
+        "wrap": 1030,
+        "salad": 470,
+        "bowl": 870
+      },
+      "nutrition6": {
+        "calories": 620,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "blt",
+      "name": "B.L.T.",
+      "group": "Local Favorites",
+      "description": "Bacon, lettuce and tomato on your choice of bread. Also on the $3.99 Deli Faves value menu as a 6-inch. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 480,
+        "footlong": 960,
+        "wrap": 730,
+        "salad": 420,
+        "bowl": 560
+      },
+      "nutrition6": {
+        "calories": 480,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "buffalo-chicken",
+      "name": "Buffalo Chicken",
+      "group": "Local Favorites",
+      "description": "Chicken with buffalo sauce on your choice of bread. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 460,
+        "footlong": 920,
+        "wrap": 640,
+        "salad": 540,
+        "bowl": 380
+      },
+      "nutrition6": {
+        "calories": 460,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "oven-roasted-turkey-ham",
+      "name": "Oven-Roasted Turkey & Ham",
+      "group": "Local Favorites",
+      "description": "Oven-roasted turkey and ham on your choice of bread. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 460,
+        "footlong": 920,
+        "wrap": 620,
+        "salad": 400,
+        "bowl": 540
+      },
+      "nutrition6": {
+        "calories": 460,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "pizza-sub",
+      "name": "Pizza Sub",
+      "group": "Local Favorites",
+      "description": "A pizza-inspired sub on your choice of bread. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 480,
+        "footlong": 960,
+        "wrap": 730,
+        "salad": 320,
+        "bowl": 580
+      },
+      "nutrition6": {
+        "calories": 480,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    },
+    {
+      "slug": "veggie-patty",
+      "name": "Veggie Patty",
+      "group": "Local Favorites",
+      "description": "A veggie patty sub on your choice of bread. At participating locations.",
+      "participatingOnly": true,
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "price": null,
+      "priceType": null,
+      "snapshot": null,
+      "calories": {
+        "sixInch": 470,
+        "footlong": 940,
+        "wrap": 740,
+        "salad": 300,
+        "bowl": 540
+      },
+      "nutrition6": {
+        "calories": 470,
+        "fat": null,
+        "sodium": null,
+        "carbs": null,
+        "protein": null
+      }
+    }
+  ],
+  "proteinPockets": [
+    {
+      "slug": "baja-chicken",
+      "name": "Baja Chicken",
+      "calories": 330,
+      "price": 3.99,
+      "priceType": "national-promo"
+    },
+    {
+      "slug": "italian-trio",
+      "name": "Italian Trio",
+      "calories": 480,
+      "price": 3.99,
+      "priceType": "national-promo"
+    },
+    {
+      "slug": "peppercorn-ranch-chicken",
+      "name": "Peppercorn Ranch Chicken",
+      "calories": 330,
+      "price": 3.99,
+      "priceType": "national-promo"
+    },
+    {
+      "slug": "turkey-ham",
+      "name": "Turkey & Ham",
+      "calories": 320,
+      "price": 3.99,
+      "priceType": "national-promo"
+    }
+  ],
+  "deliFaves": [
+    {
+      "slug": "cold-cut-combo",
+      "name": "Cold Cut Combo",
+      "price": 3.99,
+      "priceType": "national-promo",
+      "note": "6-inch $3.99; Footlong $6.99. Same sandwich as in Deli Classics."
+    },
+    {
+      "slug": "blt",
+      "name": "B.L.T.",
+      "price": 3.99,
+      "priceType": "national-promo",
+      "note": "6-inch $3.99; Footlong $6.99. Same sandwich as in Local Favorites."
+    },
+    {
+      "slug": "ham-salami",
+      "name": "Ham & Salami",
+      "price": 3.99,
+      "priceType": "national-promo",
+      "note": "6-inch $3.99; Footlong $6.99. Deli Faves value-menu item; calories not in the October 2026 nutrition PDF."
+    },
+    {
+      "slug": "spicy-pepperoni",
+      "name": "Spicy Pepperoni",
+      "price": 3.99,
+      "priceType": "national-promo",
+      "note": "6-inch $3.99; Footlong $6.99. Deli Faves value-menu item; calories not in the October 2026 nutrition PDF."
+    }
+  ],
+  "breakfast": [
+    {
+      "slug": "bacon-egg-cheese",
+      "name": "Bacon, Egg & Cheese",
+      "calories": {
+        "sixInchItalian": 550,
+        "sixInchFlatbread": 520,
+        "wrap": 900
+      }
+    },
+    {
+      "slug": "black-forest-ham-egg-cheese",
+      "name": "Black Forest Ham, Egg & Cheese",
+      "calories": {
+        "sixInchItalian": 510,
+        "sixInchFlatbread": 490,
+        "wrap": 820
+      }
+    },
+    {
+      "slug": "egg-cheese",
+      "name": "Egg & Cheese",
+      "calories": {
+        "sixInchItalian": 470,
+        "sixInchFlatbread": 440,
+        "wrap": 740
+      }
+    },
+    {
+      "slug": "steak-egg-cheese",
+      "name": "Steak, Egg & Cheese",
+      "calories": {
+        "sixInchItalian": 530,
+        "sixInchFlatbread": 500,
+        "wrap": 860
+      }
+    }
+  ],
+  "breakfastNote": "Breakfast items are listed in Subway's October 2026 nutrition PDF as available at participating locations. No breakfast hours statement was found on subway.com, and the New York store checked on 6 Dec 2026 offered no Breakfast category \u2014 so this site makes no claim that breakfast is served all day.",
+  "personalPizza": [
+    {
+      "slug": "personal-cheese-pizza",
+      "name": "Personal Cheese Pizza",
+      "calories": 700,
+      "price": 7.99,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "note": "8-inch pizza. The only personal pizza on the live store menu checked 6 Dec 2026."
+    }
+  ],
+  "soups": [
+    {
+      "slug": "broccoli-cheddar",
+      "name": "Broccoli Cheddar Soup",
+      "calories": 200,
+      "price": 2.99,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "size": "8 oz bowl"
+    },
+    {
+      "slug": "chicken-noodle",
+      "name": "Chicken Noodle Soup",
+      "calories": 70,
+      "price": 3.92,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "size": "8 oz bowl"
+    },
+    {
+      "slug": "loaded-baked-potato",
+      "name": "Loaded Baked Potato Soup with Bacon",
+      "calories": 200,
+      "price": 3.92,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "size": "8 oz bowl"
+    }
+  ],
+  "snacks": [
+    {
+      "name": "Doritos Chicken Nachos",
+      "calories": 630,
+      "price": 5.94,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Doritos Steak Nachos",
+      "calories": 640,
+      "price": 7.12,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Doritos Cheese Nachos",
+      "calories": 590,
+      "price": 4.99,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Simply Cheetos Puffs White Cheddar",
+      "calories": 200,
+      "price": 1.69,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Lay's Classic",
+      "calories": 240,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "SunChips Harvest Cheddar",
+      "calories": 210,
+      "price": 1.49,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Miss Vickie's Jalapeno",
+      "calories": 210,
+      "price": 1.49,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Doritos Nacho Cheese",
+      "calories": 260,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Lay's Baked Original",
+      "calories": 130,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Doritos Cool Ranch",
+      "calories": 260,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Lay's BBQ",
+      "calories": 230,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Lay's Salt & Vinegar",
+      "calories": 230,
+      "price": 1.3,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "SunChips Garden Salsa",
+      "calories": 210,
+      "price": 1.49,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "SunChips Original",
+      "calories": 210,
+      "price": 1.49,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "GoGo squeeZ Apple Apple",
+      "calories": 70,
+      "price": 1.59,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    }
+  ],
+  "cookies": [
+    {
+      "name": "Caramel Apple Cookie",
+      "calories": 210,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Chocolate Chip Cookie",
+      "calories": 210,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "White Chip Macadamia Nut Cookie",
+      "calories": 220,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "note": "Live store menu shows 220 cal; the October 2026 PDF lists 210 cal for this cookie. Live figure used."
+    },
+    {
+      "name": "Oatmeal Raisin Cookie",
+      "calories": 200,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Raspberry Cheesecake Cookie",
+      "calories": 210,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "Double Chocolate Cookie",
+      "calories": 210,
+      "price": 1.1,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      }
+    },
+    {
+      "name": "6 Pack Cookie Box",
+      "calories": null,
+      "price": 4.49,
+      "priceType": "snapshot-nyc",
+      "snapshot": {
+        "store": "Subway, 165 Church St, New York, NY",
+        "date": "2026-12-06",
+        "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+      },
+      "note": "No calories shown on the live store menu."
+    }
+  ],
+  "drinks": {
+    "bottled": [
+      {
+        "name": "Propel Kiwi Strawberry",
+        "calories": 0,
+        "price": 3.29,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "poppi Orange",
+        "calories": 25,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "poppi Strawberry Lemon",
+        "calories": 30,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Celsius Sparkling Orange",
+        "calories": 10,
+        "price": 3.99,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Pepsi",
+        "calories": 250,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Pepsi Wild Cherry",
+        "calories": 260,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Pepsi Zero Sugar",
+        "calories": 0,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Diet Pepsi",
+        "calories": 0,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Gatorade Cool Blue",
+        "calories": 140,
+        "price": 2.75,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Honest Kids Super Fruit Punch",
+        "calories": 35,
+        "price": 1.29,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      }
+    ],
+    "fountain": [
+      {
+        "name": "Pepsi (fountain)",
+        "calories": 380,
+        "price": 2.49,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Pepsi Zero Sugar (fountain)",
+        "calories": 0,
+        "price": 2.49,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Starry (fountain)",
+        "calories": 360,
+        "price": 2.49,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Mountain Dew (fountain)",
+        "calories": 420,
+        "price": 2.49,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      },
+      {
+        "name": "Tropicana Lemonade (fountain)",
+        "calories": 380,
+        "price": 2.49,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        }
+      }
+    ],
+    "hot": [
+      {
+        "name": "Hot Beverage",
+        "calories": null,
+        "price": 1.99,
+        "priceType": "snapshot-nyc",
+        "snapshot": {
+          "store": "Subway, 165 Church St, New York, NY",
+          "date": "2026-12-06",
+          "label": "Subway, 165 Church St, New York, NY \u2014 checked 6 Dec 2026. Prices vary by location."
+        },
+        "note": "No calories shown on the live store menu."
+      }
+    ],
+    "note": "All drinks at the checked store are PepsiCo brands; no Coca-Cola products were listed."
+  },
+  "subOfTheDay": {
+    "price6": 4.99,
+    "priceFootlong": 7.99,
+    "rotation": [
+      {
+        "day": "Sunday",
+        "item": "Spicy Italian"
+      },
+      {
+        "day": "Monday",
+        "item": "Meatball Marinara"
+      },
+      {
+        "day": "Tuesday",
+        "item": "Tuna"
+      },
+      {
+        "day": "Wednesday",
+        "item": "Sweet Onion Chicken Teriyaki"
+      },
+      {
+        "day": "Thursday",
+        "item": "Oven-Roasted Turkey"
+      },
+      {
+        "day": "Friday",
+        "item": "Black Forest Ham"
+      },
+      {
+        "day": "Saturday",
+        "item": "Italian B.M.T."
+      }
+    ],
+    "mealOfTheDay": {
+      "price6": 6.99,
+      "priceFootlong": 9.99,
+      "includes": "6-inch Sub of the Day plus a side (chips or 2 cookies) and a drink.",
+      "note": "Same daily rotation as the Sub of the Day. Footlong Meal of the Day $9.99 was shown for Sunday 6 Dec 2026 at the checked store."
+    },
+    "note": "Advertised national promo prices at participating U.S. restaurants; prices may vary by location. Footlong Sub of the Day $7.99 is the $4.99 6-inch price plus the $3 Footlong upgrade."
+  },
+  "breads": [
+    {
+      "name": "Artisan Italian (6-inch)",
+      "calories": 210
+    },
+    {
+      "name": "Hearty Multigrain (6-inch)",
+      "calories": 200
+    },
+    {
+      "name": "Italian Herbs & Cheese (6-inch)",
+      "calories": 250
+    },
+    {
+      "name": "Jalapeno Cheddar (6-inch)",
+      "calories": 240
+    },
+    {
+      "name": "Artisan Flatbread (6-inch)",
+      "calories": 220
+    },
+    {
+      "name": "12-inch Wrap",
+      "calories": 300
+    },
+    {
+      "name": "9-inch Wrap (Protein Pocket)",
+      "calories": 150
+    },
+    {
+      "name": "Mini Artisan Italian",
+      "calories": 160
+    },
+    {
+      "name": "Mini Hearty Multigrain",
+      "calories": 130
+    }
+  ],
+  "cheeses": [
+    {
+      "name": "American (6-inch portion)",
+      "calories": 80
+    },
+    {
+      "name": "Monterey Cheddar, shredded (6-inch portion)",
+      "calories": 110
+    },
+    {
+      "name": "Parmesan, grated (6-inch portion)",
+      "calories": 5
+    },
+    {
+      "name": "Pepper Jack (6-inch portion)",
+      "calories": 100
+    },
+    {
+      "name": "Provolone (6-inch portion)",
+      "calories": 90
+    }
+  ],
+  "sauces": [
+    {
+      "name": "Baja Chipotle (6-inch portion)",
+      "calories": 70
+    },
+    {
+      "name": "BBQ (6-inch portion)",
+      "calories": 25
+    },
+    {
+      "name": "Frank's RedHot Buffalo (6-inch portion)",
+      "calories": 0
+    },
+    {
+      "name": "Giardiniera (6-inch portion)",
+      "calories": 80
+    },
+    {
+      "name": "Honey Mustard (6-inch portion)",
+      "calories": 60
+    },
+    {
+      "name": "Hot Honey (6-inch portion)",
+      "calories": 30
+    },
+    {
+      "name": "Mayonnaise (6-inch portion)",
+      "calories": 100
+    },
+    {
+      "name": "Yellow Mustard (6-inch portion)",
+      "calories": 10
+    },
+    {
+      "name": "Olive Oil Blend (6-inch portion)",
+      "calories": 45
+    },
+    {
+      "name": "MVP Parmesan Vinaigrette (6-inch portion)",
+      "calories": 60
+    },
+    {
+      "name": "Peppercorn Ranch (6-inch portion)",
+      "calories": 80
+    },
+    {
+      "name": "Red Wine Vinegar (6-inch portion)",
+      "calories": 0
+    },
+    {
+      "name": "Roasted Garlic Aioli (6-inch portion)",
+      "calories": 80
+    },
+    {
+      "name": "Sweet Onion Teriyaki (6-inch portion)",
+      "calories": 30
+    }
+  ],
+  "freshFit": [
+    {
+      "name": "Black Forest Ham",
+      "calories": 280
+    },
+    {
+      "name": "Grilled Chicken",
+      "calories": 300
+    },
+    {
+      "name": "Oven Roasted Turkey",
+      "calories": 270
+    },
+    {
+      "name": "Roast Beef",
+      "calories": 300
+    },
+    {
+      "name": "Rotisserie-Style Chicken",
+      "calories": 310
+    },
+    {
+      "name": "Veggie Delite",
+      "calories": 220
+    },
+    {
+      "name": "Veggie Patty",
+      "calories": 390
+    }
+  ],
+  "freshFitNote": "Fresh Fit lighter builds use multigrain bread with fresh vegetables and no heavy sauce, from the October 2026 nutrition PDF.",
+  "kidsMiniSubs": [
+    {
+      "name": "Veggie Delite (mini multigrain bread)",
+      "calories": 140
+    },
+    {
+      "name": "Black Forest Ham (mini multigrain bread)",
+      "calories": 180
+    },
+    {
+      "name": "Oven Roasted Turkey (mini multigrain bread)",
+      "calories": 170
+    }
+  ],
+  "kidsNote": "Fresh Fit for Kids was a tile on the national menu hub, but the New York store checked on 6 Dec 2026 offered no Fresh Fit for Kids category. These mini-sub calories are from the October 2026 nutrition PDF.",
+  "sliders": [
+    {
+      "name": "Ham & Jack Slider",
+      "calories": 160,
+      "note": "Includes Pepper Jack."
+    },
+    {
+      "name": "Italian Spice Slider",
+      "calories": 250,
+      "note": "Includes American cheese and MVP Parmesan Vinaigrette."
+    },
+    {
+      "name": "Little Cheesesteak Slider",
+      "calories": 180,
+      "note": "Includes American cheese and Baja Chipotle Sauce."
+    },
+    {
+      "name": "Turkey Slider",
+      "calories": 230,
+      "note": "Includes Pepper Jack and mayonnaise."
+    }
+  ],
+  "slidersNote": "Sliders are listed in the October 2026 nutrition PDF under Breakfast & Pizza & Sliders. They were not on the live New York store menu checked 6 Dec 2026, so no price is shown.",
+  "sides": [
+    {
+      "name": "Applesauce",
+      "calories": 70,
+      "note": "At participating locations (October 2026 PDF)."
+    },
+    {
+      "name": "Hash Browns",
+      "calories": 190,
+      "note": "At participating locations (October 2026 PDF)."
+    }
+  ],
+  "excluded": [
+    {
+      "item": "Subway Series numbered builds (#1 The Philly, #2 The Outlaw, #3 The Monster, #6 The Boss, #15 Titan Turkey, #17 Garlic Roast Beef, #18 Ultimate B.M.T., #23 Hotshot Italiano, #30 The Beast, #99 Homerun Ham)",
+      "reason": "In the April 2025 nutrition PDF but absent from the October 2026 PDF and absent from the live subway.com store menu checked 6 Dec 2026. Treated as discontinued/renamed; not published."
+    },
+    {
+      "item": "Footlong Chocolate Chip Cookie (1,330 cal claim)",
+      "reason": "No Footlong cookie on the live store menu or in the October 2026 PDF. The 1,330-cal figure comes only from third-party sites and is not supported by subway.com."
+    },
+    {
+      "item": "Personal Pizza \u2014 Bacon, Meatball, Pepperoni",
+      "reason": "Listed in the October 2026 PDF, but only Cheese was on the live New York store menu checked 6 Dec 2026. Only Cheese is published as a live item."
+    },
+    {
+      "item": "Cheesy Garlic Steak / Spicy Nacho Chicken / The Beast / Fritos Chicken Enchilada",
+      "reason": "Seen on third-party calorie or delivery sites, absent from the October 2026 PDF and the live store menu. Not published."
+    },
+    {
+      "item": "Breakfast all-day claim",
+      "reason": "No hours statement found on subway.com (menu, store menu, nutrition page or official FAQ). The checked store offered no Breakfast category at all. Breakfast is listed only as 'at participating locations'."
+    }
+  ]
+}

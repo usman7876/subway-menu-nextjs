@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+/* Subway Menu theme — original "fresh deli" design.
+   Green #00964A and yellow #FFC72C are commonly cited Subway brand
+   colours, used here as an approximation (see DATA_NOTES.md). No logo,
+   no copied brand assets: the wordmark is plain text. */
+@theme {
+  --color-brand: #00964a;
+  --color-brand-dark: #007a3d;
+  --color-brand-deep: #005c2e;
+  --color-brand-light: #e6f5ec;
+  --color-accent: #ffc72c;
+  --color-accent-dark: #b98d00;
+  --color-ink: #14201a;
+  --color-body: #223029;
+  --color-cream: #fbfaf5;
+  --color-page: #ffffff;
+  --color-line: #dce8df;
+  --color-muted: #5d6f64;
+
+  --font-display: "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-body: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-page);
+  color: var(--color-body);
+  font-family: var(--font-body);
+}
+
+@layer base {
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    color: var(--color-ink);
+  }
+}
+
+::selection {
+  background: #ffc72c;
+  color: #14201a;
+}
+
+:focus-visible {
+  outline: 3px solid #00964a;
+  outline-offset: 2px;
+  border-radius: 2px;
+}

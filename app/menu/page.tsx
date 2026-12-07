@@ -2,8 +2,10 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   CATEGORIES, SANDWICHES, PROTEIN_POCKETS, DELI_FAVES, BREAKFAST,
-  PERSONAL_PIZZA, SOUPS, SNACKS, COOKIES, DRINKS, SUB_OF_THE_DAY, SLIDERS, SIDES,
+  PERSONAL_PIZZA, SOUPS, SNACKS, COOKIES, DRINKS, SLIDERS, SIDES,
 } from "@/lib/data";
+import { todayNY } from "@/lib/dates";
+import { TodaySub } from "@/components/SubOfTheDay";
 import { pageMetadata, buildBreadcrumbJsonLd } from "@/lib/seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import PriceNote from "@/components/PriceNote";
@@ -38,6 +40,9 @@ function Price({ price, type }: { price: number | null; type?: string | null }) 
 }
 
 export default function FullMenuPage() {
+  // Build-time day (US Eastern) — first paint only; TodaySub re-computes
+  // it in the visitor's browser after mount (see components/SubOfTheDay.tsx).
+  const { dayName } = todayNY();
   return (
     <div>
       <script
@@ -107,7 +112,7 @@ export default function FullMenuPage() {
           {PROTEIN_POCKETS.map((p) => (
             <li key={p.slug}>{p.name} — $3.99, {p.calories} cal</li>
           ))}
-          <li>Sub of the Day — $4.99 (6-inch). Today: {SUB_OF_THE_DAY.rotation[0].item} (Sunday).</li>
+          <li>Sub of the Day — $4.99 (6-inch). <TodaySub serverDayName={dayName} variant="menu" />.</li>
         </ul>
       </Section>
 

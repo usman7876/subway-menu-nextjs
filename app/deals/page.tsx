@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { DELI_FAVES, PROTEIN_POCKETS, SUB_OF_THE_DAY } from "@/lib/data";
+import { todayNY } from "@/lib/dates";
+import { TodaySub } from "@/components/SubOfTheDay";
 import { pageMetadata, buildBreadcrumbJsonLd, buildFaqJsonLd } from "@/lib/seo";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import { LastUpdated, FaqSection } from "@/components/Shared";
@@ -29,6 +31,9 @@ const FAQS = [
 ];
 
 export default function DealsPage() {
+  // Build-time day (US Eastern) — first paint only; TodaySub re-computes
+  // it in the visitor's browser after mount (see components/SubOfTheDay.tsx).
+  const { dayName } = todayNY();
   return (
     <div>
       <script
@@ -79,8 +84,7 @@ export default function DealsPage() {
           <p className="text-3xl font-extrabold text-brand">$4.99</p>
           <h2 className="mt-1 text-xl font-bold">Sub of the Day — 6-inch</h2>
           <p className="mt-2 text-sm leading-relaxed">
-            One sandwich a day. Today (Sunday):{" "}
-            <strong>{SUB_OF_THE_DAY.rotation[0].item}</strong>. Footlong: $7.99.
+            One sandwich a day. <TodaySub serverDayName={dayName} variant="deals" />. Footlong: $7.99.
           </p>
           <Link href="/menu/sub-of-the-day" className="mt-2 inline-block font-semibold text-brand hover:underline">
             See the full week&apos;s rotation →

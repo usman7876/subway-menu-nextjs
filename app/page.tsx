@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CATEGORIES, SANDWICHES, SUB_OF_THE_DAY } from "@/lib/data";
+import { CATEGORIES, SANDWICHES } from "@/lib/data";
+import { todayNY } from "@/lib/dates";
+import { SubOfTheDayBanner } from "@/components/SubOfTheDay";
 import { pageMetadata, buildFaqJsonLd, buildBreadcrumbJsonLd } from "@/lib/seo";
 import { DISCLAIMER, LAST_UPDATED } from "@/lib/site";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -41,13 +43,11 @@ const FAQS = [
 const GROUPS = ["Cheesesteaks", "Chicken", "Italians", "Deli Classics", "Clubs", "Local Favorites"];
 
 export default function HomePage() {
-  // Date-aware: uses the build date in US Eastern time (Subway US).
-  // Static pages freeze at build time, so this is correct on deploy day;
-  // a rebuild updates it for a new day.
-  const today = new Date();
-  const dayName = new Intl.DateTimeFormat("en-US", { timeZone: "America/New_York", weekday: "long" }).format(today);
-  const dateLabel = new Intl.DateTimeFormat("en-GB", { timeZone: "America/New_York", day: "numeric", month: "long", year: "numeric" }).format(today);
-  const todays = SUB_OF_THE_DAY.rotation.find((r) => r.day === dayName);
+  // Server value is the build-time date (US Eastern) — first paint only.
+  // SubOfTheDayBanner re-computes the day in the visitor's browser
+  // (America/New_York) after mount, so the banner stays correct every
+  // day without a rebuild.
+  const { dayName, dateLabel } = todayNY();
   return (
     <div>
       <script
@@ -84,17 +84,7 @@ export default function HomePage() {
         <p className="mt-4 text-sm text-white/80">{DISCLAIMER}</p>
       </section>
 
-      <section className="mt-8 rounded-lg border-2 border-accent bg-cream p-4">
-        <h2 className="text-lg font-bold">Today&apos;s Sub of the Day — {dayName} {dateLabel}</h2>
-        <p className="mt-1">
-          <strong>{todays?.item}</strong> — $4.99 for a 6-inch, $6.99 as the
-          Meal of the Day with a side and a drink, at participating
-          restaurants.{" "}
-          <Link href="/menu/sub-of-the-day" className="font-semibold text-brand hover:underline">
-            See the full week&apos;s rotation →
-          </Link>
-        </p>
-      </section>
+      <SubOfTheDayBanner serverDayName={dayName} serverDateLabel={dateLabel} />
 
       <section className="mt-10">
         <h2 className="text-2xl font-bold">Browse the menu by category</h2>
